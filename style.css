@@ -1,0 +1,427 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* flexbox grid for dimensjonene til content */
+
+.mainContainer {
+  display: grid;
+  grid-template-columns: 20% 1fr 25%;
+  height: 100vh;
+}
+
+.leftContent {
+  margin-left: 15%;
+}
+
+.midContent h2 {
+  margin-left: 3%;
+  margin-top: 7%;
+}
+
+/* innhold på venstre del */
+/* ------------
+
+/* logo */
+.logoPlystrer {
+  height: 50px;
+  width: 50px;
+  margin-bottom: 7%;
+}
+
+/* nav og liste venstre side */
+
+ul,
+.leftNavList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.leftListItem {
+  margin-bottom: 8%;
+}
+
+.leftListItem a {
+  text-decoration: none; /* Fjerner underline */
+  color: inherit; /* Fjerner blåfarge, arver fargen fra foreldre */
+  display: flex; /* Gjør at ikon og tekst kan ha avstand */
+  align-items: center; /* Vertikal justering */
+  gap: 10px; /* Avstand mellom ikon og tekst */
+  font-size: 1.1rem; /* Valgfritt: gjør teksten jevn */
+}
+
+/* ikoner */
+.navIcon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* knapp venstre side follow */
+
+.leftNavButton {
+  background-color: #1d9bf0;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 200px; /* ← Endre her for ønsket bredde */
+  margin-top: 20px;
+}
+/* innhold midtre del */
+
+.userPicture,
+.tweet1Picture,
+.suggImg {
+  height: 50px;
+  width: 50px;
+}
+
+/* brukeren, fra venstre, nedover */
+.userPicture {
+  border-radius: 50%;
+  object-fit: cover;
+}
+.userTweet {
+  padding: 16px;
+  max-width: 90%;
+}
+
+.userTweet__top {
+  display: flex;
+  gap: 12px;
+}
+
+.userPicture {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.userTweet__textarea {
+  flex-grow: 1;
+  resize: none;
+  height: 80px;
+  width: 100px;
+  font-size: 16px;
+  outline: none;
+}
+
+.userTweet__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.userTweet__icons {
+  font-size: 20px;
+}
+
+.userTweet__submit {
+  background-color: #1d9bf0;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.userTweet__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.userTweet__icons {
+  margin-top: 8px;
+  display: flex;
+  gap: 12px; /* avstand mellom ikonene */
+  font-size: 20px;
+  color: gray;
+  margin-left: 10%;
+}
+
+.tweet1 {
+  max-width: 90%; /* eller ønsket bredde */
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #f8f8f8;
+}
+
+.tweet1img {
+  height: 50%;
+  width: 50%;
+  margin-left: 7%;
+}
+
+/* sentrering og dimensjonering av tweets */
+.tweet1Header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* mellomrom mellom bilde og tekst */
+}
+
+.tweet1UserInfo {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  gap: 12px;
+}
+
+.tweet1UserInfo h2,
+.tweet1UserInfo p {
+  margin: 0;
+}
+
+.tweet1Text {
+  margin-left: 7%;
+  width: 90%;
+}
+
+.tweetIcons {
+  display: flex;
+  gap: 1%; /* Avstand mellom ikon-gruppene */
+  color: gray;
+  font-size: 1rem;
+  margin-top: 0.75rem;
+  align-items: center;
+  margin-left: 6%;
+}
+
+.tweetIcons span {
+  margin-left: 6px; /* Litt avstand mellom ikon og tall */
+  font-weight: 600;
+}
+
+/* høyre side/blokk */
+.logoPlystrer,
+input {
+  margin-top: 50px;
+}
+
+input {
+  width: 250px;
+  height: 40px;
+  margin-left: 6%;
+  padding: 0 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f0f0f0;
+  font-size: 16px;
+  outline: none;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+input:focus {
+  box-shadow: 0 0 0 2px #ccc;
+}
+
+.blokk1,
+.blokk2 {
+  background-color: #f7f9f9;
+  width: 75%;
+  margin-left: 6%;
+  border-radius: 15px;
+  padding: 16px;
+  margin-top: 10%;
+}
+
+.tittel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+
+.ikon {
+  font-size: 1.2rem;
+}
+
+.trendingList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.trendItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.trendText {
+  display: flex;
+  flex-direction: column;
+}
+
+.trendCategory {
+  font-size: 0.75rem;
+  color: #627785;
+}
+
+.trendTitle {
+  font-weight: bold;
+  font-size: 1rem;
+  margin: 4px 0;
+}
+
+.trendCount {
+  font-size: 0.8rem;
+  color: #627785;
+}
+
+.trendMenu {
+  font-size: 1.2rem;
+  color: #d0d0d0;
+  cursor: pointer;
+  padding-left: 12px;
+}
+
+.suggestions {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.suggestFollow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.suggImg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 5px;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin-left: 12px;
+}
+
+.userInfo strong {
+  font-size: 1rem;
+}
+
+.userInfo .tag {
+  font-size: 0.85rem;
+  color: #6c7b84;
+}
+
+.follow {
+  background-color: black;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.follow:hover {
+  background-color: #222;
+}
+
+/* css styling */
+/* Hover effekt for lenker */
+.leftListItem a {
+  transition: color 0.2s ease-in-out;
+}
+
+.leftListItem a:hover {
+  color: #1d9bf0; /* Twitter blå farge */
+}
+
+/* Hover effekt for ikoner */
+.navIcon {
+  transition: all 0.2s ease-in-out;
+  margin-right: 16px;
+}
+
+.leftListItem:hover .navIcon {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+/* knapp */
+.leftNavButton {
+  transition: all 0.2s ease-in-out;
+  border-radius: 25px;
+  border: none;
+  padding: 12px 24px;
+  background-color: #1d9bf0;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.leftNavButton:hover {
+  background-color: #1a8cd8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(29, 155, 240, 0.3);
+}
+
+.leftNavButton:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(29, 155, 240, 0.3);
+}
+
+/* trending og følg knapp */
+
+.trendItem,
+.follow {
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.follow:hover {
+  color: #1d9bf0;
+}
+
+.trendItem:hover {
+  transform: translateX(4px);
+}
+
+/* Hover effekt for trend-tittel */
+.trendTitle {
+  transition: color 0.2s ease-in-out;
+}
+
+.trendItem:hover .trendTitle {
+  color: #1d9bf0; /* Twitter blå farge */
+}
+
+/* mobil */
+
+@media only screen and (max-width: 508px) {
+  body {
+    background-color: red;
+  }
+  .rightContent,
+  .navText {
+    display: none;
+  }
+}
